@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASP System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Auth View -->
+  <div id="auth-view" class="auth-container">
+    <div class="auth-card">
+      <h1>ASP System</h1>
+      <p class="subtitle">Affiliate Service Provider</p>
+      <div id="auth-alert"></div>
+
+      <!-- Login Form -->
+      <form id="login-form">
+        <div class="form-group">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" required placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" required placeholder="password">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Login</button>
+      </form>
+
+      <!-- Register Form -->
+      <form id="register-form" class="hidden">
+        <div class="form-group">
+          <label for="reg-name">Name</label>
+          <input type="text" id="reg-name" required placeholder="Your Name">
+        </div>
+        <div class="form-group">
+          <label for="reg-email">Email</label>
+          <input type="email" id="reg-email" required placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label for="reg-password">Password</label>
+          <input type="password" id="reg-password" required minlength="6" placeholder="6 characters minimum">
+        </div>
+        <div class="form-group">
+          <label for="reg-role">Role</label>
+          <select id="reg-role">
+            <option value="affiliate">Affiliate</option>
+            <option value="advertiser">Advertiser</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Register</button>
+      </form>
+
+      <p class="text-center mt-1">
+        <span id="auth-toggle" class="link-toggle">Create an account</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- App View -->
+  <div id="app-view" class="app-layout hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">ASP System</div>
+      <div class="sidebar-user">
+        <div id="user-name"></div>
+        <div id="user-role" class="role-badge"></div>
+      </div>
+      <nav id="sidebar-nav"></nav>
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </aside>
+    <main class="main-content" id="main-content"></main>
+  </div>
+
+  <!-- Modal container -->
+  <div id="modal-container"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

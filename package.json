@@ -1,0 +1,24 @@
+{
+  "name": "asp-system",
+  "version": "1.0.0",
+  "description": "Affiliate Service Provider System - トラッキングURL発行・流入経路測定・報酬自動計算",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js",
+    "dev": "node server/app.js",
+    "init-db": "node server/config/init-db.js",
+    "seed": "node server/config/seed.js",
+    "test": "node --test server/tests/**/*.test.js"
+  },
+  "keywords": ["affiliate", "asp", "tracking"],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.0.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "nanoid": "^3.3.7"
+  }
+}
